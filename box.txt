@@ -1,0 +1,25 @@
+jangow                   : https://download.vulnhub.com/jangow/jangow-01-1.0.1.ova
+Planet Earth             : https://download.vulnhub.com/theplanets/Earth.ova
+Pentester Lab: Web For   : https://www.vulnhub.com/entry/pentester-lab-web-for-pentester,71/
+Pentester Lab: Web For 1 : https://www.vulnhub.com/entry/pentester-lab-web-for-pentester-ii,68/
+WebSploit2018: 1         : https://www.vulnhub.com/entry/websploit2018-1,253/
+me-and-my-girlfriend     : https://www.vulnhub.com/entry/me-and-my-girlfriend-1,409/
+
+
+
+
+
+
+the-library-1           : https://www.vulnhub.com/entry/the-library-1,334/
+broken-gallery          : https://www.vulnhub.com/entry/broken-gallery,344/
+ai-web-1                : https://www.vulnhub.com/entry/ai-web-1,353/
+mumbai-1                : https://www.vulnhub.com/entry/mumbai-1,372/
+ha-naruto               : https://www.vulnhub.com/entry/ha-naruto,381/
+
+
+
+
+
+
+
+Xtreme Vulnerable Web Application (XVWA): 1 : https://www.vulnhub.com/entry/xtreme-vulnerable-web-application-xvwa-1,209/
